@@ -19,7 +19,7 @@ The Git Repos that you will be working for front-end development:
 
 ### Git Workflow
 
-Through out project development we will be following the process documented in guide: [Git Workflow](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Project-Development-&-Git-Workflow)
+Through out project development we will be following the process documented in guide: [Git Workflow](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Project-Development-&-Git-Workflow). The status on the project tab should reflect the development status.
 
 1. A develop branch has been created on the **frontend-server** and **frontend-app** repos. 
 2. On the **frontend-app** repo, each page assigned will be a new feature-branch. Once you have developed and tested the feature, it will be pushed to _**develop**_ branch. Once the develop branch has been tested and is stable, it will be pushed to the _**master**_ branch.
