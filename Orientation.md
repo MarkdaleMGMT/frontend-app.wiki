@@ -1,0 +1,24 @@
+### Functional Documentation
+
+To gain a little insight over the functionality of multiple investment, multiple currencies, read the following guide:
+[Multiple Investments, Multiple Currencies](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Multiple-Investments,-Multiple-Currencies)
+
+### API Documentation 
+
+* [Transaction Methods API Documentation](https://github.com/MarkdaleMGMT/transaction-methods/wiki/API-Documentation)
+* [Frontend API Documentation](https://github.com/MarkdaleMGMT/frontend-methods/wiki/API-Documentation)
+
+### Frontend Design 
+* [Adobe XD Design](https://xd.adobe.com/spec/ed01eb41-1d41-4fb1-7df9-28244e83c8a4-9b30/)
+
+### Git Repos
+
+The Git Repos that you will be working for front-end development:
+* [Frontend Server](https://github.com/MarkdaleMGMT/frontend-server): NodeJS server for Frontend API
+* [Frontend App](https://github.com/MarkdaleMGMT/frontend-app): Dashboard React App 
+
+### Git Workflow
+
+Through out project development we will be following the process documented in guide: [Git Workflow](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Project-Development-&-Git-Workflow)
+A develop branch has been created on the **frontend-server** and **frontend-app** repos. Each page assigned will be a new feature-branch. Once you have developed and tested the feature, it will be pushed to _**develop**_ branch. Once the develop branch has been tested and is stable, it will be pushed to the **master** branch.
+
