@@ -16,6 +16,7 @@ To gain a little insight over the functionality of multiple investment, multiple
 The Git Repos that you will be working for front-end development:
 * [Frontend Server](https://github.com/MarkdaleMGMT/frontend-server): NodeJS server for Frontend API
 * [Frontend App](https://github.com/MarkdaleMGMT/frontend-app): Dashboard React App 
+* [Transaction Methods Sever](https://github.com/MarkdaleMGMT/transaction-methods): checkout **feature-multiple-currency** branch and run that
 
 ### Git Workflow
 
@@ -26,5 +27,7 @@ Through out project development we will be following the process documented in g
 3. Similarly on the **frontend-server** repo, each API will be a new feature-branch.
 
 
-
+## Database Setup
+This assumes that you have run Steps 1-6 from the [Setup Guide](https://github.com/MarkdaleMGMT/transaction-methods/wiki)
+1. Navigate to transaction methods server and in **ecosystem.config.js** file, replace value for **INVESTMENT_ACNT** with _**investment_user**_ and value for **RAKE_ACNT** with _**rake_user**_
 
