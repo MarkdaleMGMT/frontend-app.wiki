@@ -29,5 +29,15 @@ Through out project development we will be following the process documented in g
 
 ## Database Setup
 This assumes that you have run Steps 1-6 from the [Setup Guide](https://github.com/MarkdaleMGMT/transaction-methods/wiki)
-1. Navigate to transaction methods server and in **ecosystem.config.js** file, replace value for **INVESTMENT_ACNT** with _**investment_user**_ and value for **RAKE_ACNT** with _**rake_user**_
+1. Navigate to transaction methods server and in **ecosystem.config.js** file, replace value for **INVESTMENT_ACNT** with _**investment_user**_ and value for **RAKE_ACNT** with _**rake_user**_. Save and close the file
 
+2. Restart the transaction methods server by typing 
+```
+pm2 start ecosystem.config.js
+```
+
+3. Sign Up new users using admin's referral code : 21232
+
+4. Call Create Investment API to create new investments: [Create Investment API](https://documenter.getpostman.com/view/1176933/S17qR95n?version=latest#0c8fcd1b-a4a5-49e5-bf9c-088053669d3e)
+
+5. Call Deposit, Withdrawal and Global Update APIs for each investment 
