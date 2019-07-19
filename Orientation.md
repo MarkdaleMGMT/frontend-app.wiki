@@ -7,7 +7,7 @@ To gain a little insight over the functionality of multiple investment, multiple
 
 The following are documentations of all the APIs that have been developed. To use them correctly, you will need to replace the IP with that the provided server instance.
 
-* [Transaction Methods API Documentation](https://github.com/MarkdaleMGMT/transaction-methods/wiki/API-Documentation)
+* [Transaction Methods API Documentation](https://documenter.getpostman.com/view/1176933/S17qR95n?version=latest#d6326c1f-f061-4f1f-9930-e48228b26dba)
 * [Frontend API Documentation](https://github.com/MarkdaleMGMT/frontend-methods/wiki/API-Documentation)
 
 ### Frontend Design 
