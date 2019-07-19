@@ -1,3 +1,6 @@
+### Project Architecture
+![image](https://user-images.githubusercontent.com/8964380/52172435-f7c64d00-273c-11e9-8337-a92495ad6b07.png)
+
 ### Functional Documentation
 
 To gain a little insight over the functionality of multiple investment, multiple currencies, read the following guide:
