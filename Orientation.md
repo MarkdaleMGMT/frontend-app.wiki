@@ -50,6 +50,6 @@ pm2 start ecosystem.config.js
 
 6. Call Deposit, Withdrawal and Global Update APIs for each investment 
 
-###Dev environment setup
+## Dev environment setup
 
 To setup your local development follow this [link](https://github.com/MarkdaleMGMT/frontend-app/wiki/Frontend-Setup)
