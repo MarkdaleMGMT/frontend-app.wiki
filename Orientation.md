@@ -49,3 +49,5 @@ pm2 start ecosystem.config.js
 5. Call Create Investment API to create new investments: [Create Investment API](https://documenter.getpostman.com/view/1176933/S17qR95n?version=latest#0c8fcd1b-a4a5-49e5-bf9c-088053669d3e)
 
 6. Call Deposit, Withdrawal and Global Update APIs for each investment 
+
+To setup your local development follow this [link](https://github.com/MarkdaleMGMT/frontend-app/wiki/Frontend-Setup)
