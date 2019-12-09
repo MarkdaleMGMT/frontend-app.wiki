@@ -35,7 +35,7 @@ Through out project development we will be following the process documented in g
 ## Database Setup
 This section assumes that you have your own server. If you are attempting a coding challenge, please ignore items 1, 2, 3 below. 
 
-1. Run Steps 1-6 from the [Setup Guide](https://github.com/MarkdaleMGMT/transaction-methods/wiki)
+1. Run Steps 1-6 from the [Setup Guide](https://github.com/MarkdaleMGMT/FullDeployment/wiki) to the FullDeployment repo
 
 2. Navigate to transaction methods server and in **ecosystem.config.js** file, replace value for **INVESTMENT_ACNT** with _**investment_user**_ and value for **RAKE_ACNT** with _**rake_user**_. Save and close the file
 
