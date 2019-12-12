@@ -25,6 +25,15 @@ Both should show version number if successful.
 ### Create folder:
 Create a folder on your computer to hold the project
 
+Can do it via the terminal by running:
+```
+mkdir "new folder name"
+```
+then go into the folder:
+```
+cd "new folder name"
+```
+
 ### Clone frontend-app:
 
 ```
