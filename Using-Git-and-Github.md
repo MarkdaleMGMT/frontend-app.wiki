@@ -46,6 +46,12 @@ To commit your changes after staging them, run:
 git commit -m "(enter a message about the changes you made)"
 ```
 Keep the quotes, don't use the brackets
-push 
+
+### Pushing:
+
+After committing your changes, push to github:
+```
+git push
+```
 
 merge
