@@ -33,7 +33,10 @@ then go into the folder:
 ```
 cd "new folder name"
 ```
-
+### Configure GitHub with code editor:
+```
+git config --global user.name<your github user id>
+```
 ### Clone frontend-app:
 
 ```
