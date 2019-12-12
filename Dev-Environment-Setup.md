@@ -9,8 +9,16 @@
 
 From MarkdaleManagement github, fork the [frontend-app](https://github.com/MarkdaleMGMT/frontend-app)
 
+### Download Node.js:
+[Node](https://nodejs.org/en/download/) which will also include npm.
 
-download npm
+### Create folder:
+Create a folder on your computer to hold the project
+
+```
+cd "Your new folder"
+```
+
 dependencies updated
 create react app
 npm start
