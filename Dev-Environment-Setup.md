@@ -12,6 +12,15 @@ From MarkdaleManagement github, fork the [frontend-app](https://github.com/Markd
 ### Download Node.js:
 [Node](https://nodejs.org/en/download/) which will also include npm.
 
+Check if Node and npm have successfully insatlled by running in your terminal:
+Both should show verison number if successful
+```
+node -v
+```
+```
+npm -v
+```
+
 ### Create folder:
 Create a folder on your computer to hold the project
 
