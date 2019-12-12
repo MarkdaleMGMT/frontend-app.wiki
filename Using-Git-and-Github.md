@@ -1,5 +1,5 @@
 ### Branching:
-#### To check the current branch your on:
+#### To check the current branch you're on:
 ```
 git branch
 ```
