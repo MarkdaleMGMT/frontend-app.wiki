@@ -80,6 +80,6 @@ npm start
 *git docs
 stage change, commit, push, (merge)
 
-#### For server setup and update refer to the docs:
+#### For server setup and update refer to the [docs](https://github.com/MarkdaleMGMT/transaction-methods/wiki)
 
 
