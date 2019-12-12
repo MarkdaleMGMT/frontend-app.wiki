@@ -47,7 +47,7 @@ cd "new folder name"
 ```
 ### Configure GitHub with code editor:
 ```
-git config --global user.name<your github user id>
+git config --global user.name "your username"
 ```
 ### Clone frontend-app:
 
