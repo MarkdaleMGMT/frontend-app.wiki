@@ -12,6 +12,7 @@ On Mac:
 brew install git
 ```
 On Windows:
+
 Install through the site: https://gitforwindows.org/
 
 ### Setup github account:
@@ -21,10 +22,6 @@ Install through the site: https://gitforwindows.org/
 ```
 git config --global user.name "your github username"
 ```
-### Fork repo frontend-app:
-
-From MarkdaleManagement github, fork the [frontend-app](https://github.com/MarkdaleMGMT/frontend-app)
-
 ### Download Node.js:
 [Node](https://nodejs.org/en/download/) which will also include npm.
 
@@ -37,6 +34,10 @@ node -v
 npm -v
 ```
 Both should show version number if successful.
+
+### Fork repo frontend-app:
+
+From MarkdaleManagement github, fork the [frontend-app](https://github.com/MarkdaleMGMT/frontend-app)
 
 ### Create folder:
 Create a folder on your computer to hold the project
