@@ -1,4 +1,4 @@
-![](https://github.com/MarkdaleMGMT/frontend-app/blob/testing/Screenshot%20from%202019-12-12%2013-50-44.png)### Download code editor of choice: 
+### Download code editor of choice: 
 
 [Visual studio](https://code.visualstudio.com/download), [sublime](https://www.sublimetext.com/3), [ATOM](https://flight-manual.atom.io/getting-started/sections/installing-atom/)
 
@@ -41,6 +41,7 @@ Both should show version number if successful.
 ### Fork repo frontend-app:
 
 From MarkdaleManagement github, fork the [frontend-app](https://github.com/MarkdaleMGMT/frontend-app)
+![](https://github.com/MarkdaleMGMT/frontend-app/blob/37e5329a8d2f8318b6591f6814f9cbf004f89505/20191212_145957.png)
 
 ### Create folder:
 Create a folder on your computer to hold the project
