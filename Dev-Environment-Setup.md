@@ -3,6 +3,8 @@
 [Visual studio](https://code.visualstudio.com/download), [sublime](https://www.sublimetext.com/3), [ATOM](https://flight-manual.atom.io/getting-started/sections/installing-atom/)
 ### Setup git:
 
+Through the [site](https://git-scm.com/downloads) or
+
 On Linux:
 ```
 sudo apt-get install git
