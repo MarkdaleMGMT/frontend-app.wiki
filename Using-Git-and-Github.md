@@ -39,8 +39,12 @@ Then run:
 git status
 ```
 
-commit
+### Committing:
 
+To commit your changes after staging them, run:
+```
+git commit -m "(enter a message about the changes you made, keep the quotes, don't use the brackets)"
+```
 push 
 
 merge
