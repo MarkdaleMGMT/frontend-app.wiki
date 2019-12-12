@@ -79,5 +79,7 @@ npm start
 
 *git docs
 stage change, commit, push, (merge)
-**update server
+
+#### For server setup and update refer to the docs:
+
 
