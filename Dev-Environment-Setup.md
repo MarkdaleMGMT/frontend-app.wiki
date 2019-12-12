@@ -20,7 +20,8 @@ node -v
 ```
 npm -v
 ```
-Both should show verison number if successful
+Both should show version number if successful.
+
 ### Create folder:
 Create a folder on your computer to hold the project
 
@@ -44,9 +45,7 @@ npm install
 ```
 npm start
 ```
-dependencies updated
-create react app
-npm start
+
 *git docs
 stage change, commit, push, (merge)
 **update server
