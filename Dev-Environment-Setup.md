@@ -19,7 +19,7 @@ Install through the site: https://gitforwindows.org/
 
 ### Configure GitHub with code editor:
 ```
-git config --global user.name "your username"
+git config --global user.name "your github username"
 ```
 ### Fork repo frontend-app:
 
