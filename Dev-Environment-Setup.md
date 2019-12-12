@@ -50,8 +50,9 @@ ssh-add ~/.ssh/id_rsa
 ```
 clip < ~/.ssh/id_rsa.pub
 ```
+This will copy the SSH key to your clipboard
 
-Lastly:
+#### Lastly:
 
 Go to this [GitHub link](https://github.com/settings/keys), click on New SSH key and hit paste in the Key section.
 
