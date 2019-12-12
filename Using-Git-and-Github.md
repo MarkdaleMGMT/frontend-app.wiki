@@ -3,12 +3,12 @@
 ```
 git branch
 ```
-To switch to a different branch:
+#### To switch to a different branch:
 ```
 git checkout "name of branch to switch to"
 ```
 
-To create a new branch from the current branch you're on:
+####To create a new branch from the current branch you're on:
 
 First:
 ```
@@ -23,7 +23,7 @@ git branch "your new branch name"
 
 To switch to the new branch, follow switching branches guideline above.
 
-To create new branch and switch in one step:
+#### To create new branch and switch in one step:
 ```
 git checkout -b "new branch name"
 ```
