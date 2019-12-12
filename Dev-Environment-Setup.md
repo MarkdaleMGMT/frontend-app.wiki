@@ -41,6 +41,7 @@ Both should show version number if successful.
 ### Fork repo frontend-app:
 
 From MarkdaleManagement github, fork the [frontend-app](https://github.com/MarkdaleMGMT/frontend-app)
+
 ![](https://github.com/MarkdaleMGMT/frontend-app/blob/37e5329a8d2f8318b6591f6814f9cbf004f89505/20191212_145957.png)
 
 ### Create folder:
