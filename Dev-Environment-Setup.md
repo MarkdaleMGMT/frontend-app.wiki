@@ -1,4 +1,5 @@
-Download code editor of choice: link for most popular
+Download code editor of choice: 
+https://code.visualstudio.com/download
 set up github account
 clone repo frontend-app
 download npm
