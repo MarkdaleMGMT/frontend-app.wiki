@@ -15,10 +15,26 @@ From MarkdaleManagement github, fork the [frontend-app](https://github.com/Markd
 ### Create folder:
 Create a folder on your computer to hold the project
 
+### Clone frontend-app:
+
 ```
 cd "Your new folder"
 ```
+```
+git clone git@github.com:"your github account name"/frontend-app.git
+```
 
+
+### Run app on your computer:
+```
+cd frontend-app/
+```
+```
+npm install
+```
+```
+npm start
+```
 dependencies updated
 create react app
 npm start
