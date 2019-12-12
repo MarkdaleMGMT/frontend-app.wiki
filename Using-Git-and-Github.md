@@ -28,7 +28,16 @@ To switch to the new branch, follow switching branches guideline above.
 git checkout -b "new branch name"
 ```
 
-stage
+### Staging:
+
+After making changes to code in your editor, stage your changes by running:
+```
+git add "name of file your made changes to, ex. index.js"
+```
+Then run:
+```
+git status
+```
 
 commit
 
