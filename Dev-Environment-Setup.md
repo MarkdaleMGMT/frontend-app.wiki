@@ -1,6 +1,6 @@
 Download code editor of choice: 
 
-[Visual studio](https://code.visualstudio.com/download), https://www.sublimetext.com/3
+[Visual studio](https://code.visualstudio.com/download),[sublime](https://www.sublimetext.com/3), 
 set up github account
 clone repo frontend-app
 download npm
