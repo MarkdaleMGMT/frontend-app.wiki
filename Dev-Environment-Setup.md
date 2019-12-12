@@ -108,9 +108,6 @@ npm install
 npm start
 ```
 
-*git docs
-stage change, commit, push, (merge)
-
 #### [Next Step: Using Git and GitHub](https://github.com/MarkdaleMGMT/frontend-app/wiki/Using-Git-and-Github)
 
 #### For server setup and update refer to the [docs](https://github.com/MarkdaleMGMT/transaction-methods/wiki)
