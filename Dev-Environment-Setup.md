@@ -26,6 +26,17 @@ Install through the site: https://gitforwindows.org/
 git config --global user.name "your github username"
 git config --global user.email "your email registered on github"
 ```
+### Add SSH key:
+
+Generate new SSH key:
+```
+ssh-keygen -t rsa -b 4096 -C "your email registered on github"
+```
+You will be prompted to enter a a file to save the key. You can hit Enter to default.
+Then add a secure paraphrase of your choice.
+[Add SSH key](https://github.com/settings/keys) to your github account to save time with cloning later.
+
+
 
 
 ### Download Node.js:
