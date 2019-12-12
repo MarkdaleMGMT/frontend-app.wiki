@@ -24,7 +24,10 @@ Install through the site: https://gitforwindows.org/
 ### Configure GitHub with code editor:
 ```
 git config --global user.name "your github username"
+git config --global user.email "your email registered on github"
 ```
+
+
 ### Download Node.js:
 [Node](https://nodejs.org/en/download/) which will also include npm.
 
