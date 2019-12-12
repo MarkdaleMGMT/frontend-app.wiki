@@ -1,8 +1,19 @@
 ### Download code editor of choice: 
 
 [Visual studio](https://code.visualstudio.com/download), [sublime](https://www.sublimetext.com/3), [ATOM](https://flight-manual.atom.io/getting-started/sections/installing-atom/)
+### Setup git:
 
-### Set up github account:
+On Linux:
+```sudo apt-get install git
+```
+On Mac:
+```
+brew install git
+```
+On Windows:
+Install through the site: https://gitforwindows.org/
+
+### Setup github account:
 [GitHub](https://github.com/)
 
 ### Fork repo frontend-app:
