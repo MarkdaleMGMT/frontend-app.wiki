@@ -45,7 +45,7 @@ To commit your changes after staging them, run:
 ```
 git commit -m "(enter a message about the changes you made)"
 ```
-Keep the quotes, don't use the brackets
+Keep the quotes, don't need the brackets
 
 ### Pushing:
 
