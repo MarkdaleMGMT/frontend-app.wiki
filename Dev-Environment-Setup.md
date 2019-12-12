@@ -17,6 +17,10 @@ Install through the site: https://gitforwindows.org/
 ### Setup github account:
 [GitHub](https://github.com/)
 
+### Configure GitHub with code editor:
+```
+git config --global user.name "your username"
+```
 ### Fork repo frontend-app:
 
 From MarkdaleManagement github, fork the [frontend-app](https://github.com/MarkdaleMGMT/frontend-app)
@@ -45,10 +49,7 @@ then go into the folder:
 ```
 cd "new folder name"
 ```
-### Configure GitHub with code editor:
-```
-git config --global user.name "your username"
-```
+
 ### Clone frontend-app:
 
 ```
