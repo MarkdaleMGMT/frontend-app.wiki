@@ -28,16 +28,32 @@ git config --global user.email "your email registered on github"
 ```
 ### Add SSH key:
 
-Generate new SSH key:
+Add SSH key to your github account to save time with cloning later.
+
+#### Generate new SSH key:
 ```
 ssh-keygen -t rsa -b 4096 -C "your email registered on github"
 ```
 You will be prompted to enter a a file to save the key. You can hit Enter to default.
+
 Then add a secure paraphrase of your choice.
-[Add SSH key](https://github.com/settings/keys) to your github account to save time with cloning later.
 
+#### Next:
+```
+eval $(ssh agent -s)
+```
+#### Then:
+```
+ssh-add ~/.ssh/id_rsa
+```
+#### Followed by:
+```
+clip < ~/.ssh/id_rsa.pub
+```
 
+Lastly:
 
+Go to this [GitHub link](https://github.com/settings/keys), click on New SSH key and hit paste in the Key section.
 
 ### Download Node.js:
 [Node](https://nodejs.org/en/download/) which will also include npm.
