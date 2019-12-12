@@ -4,7 +4,8 @@
 ### Setup git:
 
 On Linux:
-```sudo apt-get install git
+```
+sudo apt-get install git
 ```
 On Mac:
 ```
