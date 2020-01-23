@@ -97,7 +97,7 @@ git clone git@github.com:"your github account name"/frontend-app.git
 ```
 
 
-### Run app on your computer:
+### Run app locally on your computer:
 ```
 cd frontend-app/
 ```
