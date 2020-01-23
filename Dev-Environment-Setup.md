@@ -59,7 +59,7 @@ Go to this [GitHub link](https://github.com/settings/keys), click on New SSH key
 ### Download Node.js:
 [Node](https://nodejs.org/en/download/) which will also include npm.
 
-Check if Node and npm have successfully insatlled by running in your terminal:
+Check if Node and npm have successfully installed by running in your terminal:
 
 ```
 node -v
