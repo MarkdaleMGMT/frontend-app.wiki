@@ -1,9 +1,9 @@
 # Testing Strategies
  
 ### Browser Compatibility 
-Browser : | Google Chrome | Firefox | Internet Explorer | Safari | Opera 
+Browser | Google Chrome | Firefox | Internet Explorer | Safari | Opera 
 --- | --- | --- | --- |--- |---
-0 | 301 | 283 | 290 | 286 | 289 | 285 
+Compatibility | 1 | 1 | 1 | 1 | 0 | 0 
 
 ### Operating System Compatibility 
 
