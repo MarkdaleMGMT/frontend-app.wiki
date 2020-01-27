@@ -33,7 +33,7 @@ Through out project development we will be following the process documented in g
 
 
 ## Connecting to Existing Database
-In order to test updates to your work, connect to one of our servers.
+When running locally there is no need to run the back-end but in order to see back-end changes, connect to one of our servers.
 
 Go to the [config file](https://github.com/MarkdaleMGMT/frontend-app/blob/develop/src/config.js) in the frontend-app in your code editor. 
 
