@@ -36,6 +36,7 @@ Through out project development we will be following the process documented in g
 In order to test updates to your work, connect to one of our servers.
 
 Go to the [config file](https://github.com/MarkdaleMGMT/frontend-app/blob/develop/src/config.js) in the frontend-app in your code editor. 
+
 Make sure serverIP is set to "http://165.227.35.11". 
 
 ## Dev environment setup
