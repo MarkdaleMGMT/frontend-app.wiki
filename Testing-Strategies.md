@@ -3,7 +3,7 @@
 ### Browser Compatibility 
 Browser | Google Chrome | Firefox | Internet Explorer | Safari | Opera 
 --- | --- | --- | --- |--- |---
-Compatibility | 1 | 1 | 1 | 1 | 0 | 0 
+Compatibility | 1 | 0 | 0 | 0 | 1 | 1 
 
 ### Operating System Compatibility 
 
