@@ -32,23 +32,11 @@ Through out project development we will be following the process documented in g
 3. Similarly on the **frontend-server** repo, each API will be a new feature-branch.
 
 
-## Database Setup
-This section assumes that you have your own server. If you are attempting a coding challenge, please ignore items 1, 2, 3 below. 
+## Connecting to Existing Database
+In order to test updates to your work, connect to one of our servers.
 
-1. Run Steps 1-6 from the [Setup Guide](https://github.com/MarkdaleMGMT/FullDeployment/wiki) to the FullDeployment repo
-
-2. Navigate to transaction methods server and in **ecosystem.config.js** file, replace value for **INVESTMENT_ACNT** with _**investment_user**_ and value for **RAKE_ACNT** with _**rake_user**_. Save and close the file
-
-3. Restart the transaction methods server by typing 
-```
-pm2 start ecosystem.config.js
-```
-
-4. Sign Up new users using admin's referral code : 21232
-
-5. Call Create Investment API to create new investments: [Create Investment API](https://documenter.getpostman.com/view/1176933/S17qR95n?version=latest#0c8fcd1b-a4a5-49e5-bf9c-088053669d3e)
-
-6. Call Deposit, Withdrawal and Global Update APIs for each investment 
+Go to the [config file](https://github.com/MarkdaleMGMT/frontend-app/blob/develop/src/config.js) in the frontend-app. 
+Make sure serverIP is set to "http://165.227.35.11". 
 
 ## Dev environment setup
 
