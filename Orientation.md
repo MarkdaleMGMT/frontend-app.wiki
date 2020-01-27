@@ -41,4 +41,4 @@ Make sure serverIP is set to "http://165.227.35.11".
 
 ## Dev environment setup
 
-To setup your local development follow this [link](https://github.com/MarkdaleMGMT/frontend-app/wiki/Frontend-Setup)
+To setup your local development follow this [link](https://github.com/MarkdaleMGMT/frontend-app/wiki/Dev-Environment-Setup)
