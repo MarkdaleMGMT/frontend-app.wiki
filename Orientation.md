@@ -37,7 +37,7 @@ When running locally there is no need to run the back-end but in order to see ba
 
 Go to the [config file](https://github.com/MarkdaleMGMT/frontend-app/blob/develop/src/config.js) in the frontend-app in your code editor. 
 
-Make sure serverIP is set to "http://165.227.35.11". 
+Make sure serverIP is set to whatever server IP we provide to you (we will point you to a server with data if you ask for one). 
 
 ## Dev environment setup
 
