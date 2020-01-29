@@ -78,6 +78,13 @@ From MarkdaleManagement github, fork the [frontend-app](https://github.com/Markd
 
 ![](https://github.com/MarkdaleMGMT/frontend-app/blob/37e5329a8d2f8318b6591f6814f9cbf004f89505/20191212_145957.png)
 
+Alternatively, you can fork a repo from the terminal by running:
+```
+git clone <name of github repo>
+cd <name of github repo>
+git fork
+```
+
 ### Create folder:
 Create a folder on your computer to hold the project
 
@@ -110,6 +117,30 @@ npm install
 ```
 npm start
 ```
+
+### Setup for remote instance
+
+To be able to connect to a remote instance, you will need to install an SSH Client.
+
+#### For Linux:
+
+Run in terminal:
+```
+sudo apt-get update
+```
+then:
+```
+sudo apt-get install -y putty
+```
+
+#### For Mac:
+Go to command line and type:
+```
+ssh username@ip address
+```
+
+#### For Windows:
+Download from [site](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 #### [Next Step: Using Git and GitHub](https://github.com/MarkdaleMGMT/frontend-app/wiki/Using-Git-and-Github)
 
