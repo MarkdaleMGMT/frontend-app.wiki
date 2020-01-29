@@ -1,3 +1,4 @@
+***
 ### Basic Setup
 #### (skip any of the steps below if you've already setup):
 #### Download code editor of choice: 
@@ -70,7 +71,7 @@ node -v
 npm -v
 ```
 Both should show version number if successful.
-
+***
 ### Fork repo frontend-app:
 
 From MarkdaleManagement github, fork the [frontend-app](https://github.com/MarkdaleMGMT/frontend-app)
