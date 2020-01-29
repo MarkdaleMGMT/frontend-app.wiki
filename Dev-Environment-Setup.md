@@ -1,6 +1,6 @@
 ***
 ### Basic Setup
-#### (skip any of the steps below if you've already setup):
+#### (skip steps previously installed and continue with forking below):
 #### Download code editor of choice: 
 
 [Visual studio](https://code.visualstudio.com/download), [sublime](https://www.sublimetext.com/3), [ATOM](https://flight-manual.atom.io/getting-started/sections/installing-atom/)
