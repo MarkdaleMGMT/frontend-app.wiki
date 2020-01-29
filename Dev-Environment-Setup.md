@@ -144,6 +144,22 @@ Download from [site](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.h
 
 #### For Connecting to a remote instance go to [docs](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Connecting-to-a-remote-instance)
 
+### Making changes to your work
+
+In order to make changes and update the server:
+
+1. Edit on your local machine
+2. Push to GitHub (see Next Step docs below for how to push to GitHub)
+3. Pull changes to the server by running the following lines in your SSH client:
+```
+cd FullDeployment
+cd frontend-app
+git pull
+cd ..
+sh setupFrontendApp.sh frontend-app
+```
+
+
 #### [Next Step: Using Git and GitHub](https://github.com/MarkdaleMGMT/frontend-app/wiki/Using-Git-and-Github)
 
 #### For server setup and update refer to the [docs](https://github.com/MarkdaleMGMT/transaction-methods/wiki)
