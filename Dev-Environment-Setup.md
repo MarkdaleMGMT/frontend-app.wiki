@@ -142,6 +142,8 @@ ssh username@ip address
 #### For Windows:
 Download from [site](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
+#### Continue to [Connecting to a remote instance](https://github.com/MarkdaleMGMT/transaction-methods/wiki/Connecting-to-a-remote-instance)
+
 #### [Next Step: Using Git and GitHub](https://github.com/MarkdaleMGMT/frontend-app/wiki/Using-Git-and-Github)
 
 #### For server setup and update refer to the [docs](https://github.com/MarkdaleMGMT/transaction-methods/wiki)
