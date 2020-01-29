@@ -1,9 +1,9 @@
-## Basic Setup:
-### Download code editor of choice: 
+### Basic Setup:
+#### Download code editor of choice: 
 
 [Visual studio](https://code.visualstudio.com/download), [sublime](https://www.sublimetext.com/3), [ATOM](https://flight-manual.atom.io/getting-started/sections/installing-atom/)
 
-### Setup git:
+#### Setup git:
 
 Through the [site](https://git-scm.com/downloads) or terminal:
 
@@ -19,10 +19,10 @@ Windows:
 
 Install through the site: https://gitforwindows.org/
 
-### Setup github account:
+#### Setup github account:
 [GitHub](https://github.com/)
 
-### Configure GitHub with code editor:
+#### Configure GitHub with code editor:
 ```
 git config --global user.name "your github username"
 git config --global user.email "your email registered on github"
@@ -57,7 +57,7 @@ This will copy the SSH key to your clipboard
 
 Go to this [GitHub link](https://github.com/settings/keys), click on New SSH key and hit paste in the Key section.
 
-### Download Node.js:
+#### Download Node.js:
 [Node](https://nodejs.org/en/download/) which will also include npm.
 
 Check if Node and npm have successfully installed by running in your terminal:
