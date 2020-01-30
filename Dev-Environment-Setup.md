@@ -79,6 +79,14 @@ From MarkdaleManagement github, fork the [frontend-app](https://github.com/Markd
 ![](https://github.com/MarkdaleMGMT/frontend-app/blob/37e5329a8d2f8318b6591f6814f9cbf004f89505/20191212_145957.png)
 
 Alternatively, you can fork a repo from the terminal by running:
+First you will need to install [hub](https://hub.github.com/)
+
+run(if you have homebrew, otherwise check the hub link above for alternative installation):
+```
+brew install hub
+git config --global hub.protocol https
+```
+then to fork:
 ```
 git clone <name of github repo>
 cd <name of github repo>
