@@ -168,6 +168,10 @@ cd ..
 sh setupFrontendApp.sh frontend-app
 ```
 
+### Viewing changes in the browser
+
+To view changes you will need a server IP address and a user to login, please ask us for those details.
+
 
 #### [Next Step: Using Git and GitHub](https://github.com/MarkdaleMGMT/frontend-app/wiki/Using-Git-and-Github)
 
