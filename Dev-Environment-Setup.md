@@ -125,6 +125,7 @@ npm install
 ```
 npm start
 ```
+To connect to local host, use http://localhost:3000 in the browser.
 
 ### Setup for remote instance
 
