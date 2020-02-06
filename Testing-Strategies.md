@@ -4,7 +4,7 @@
 * Browser 
 * Google Chrome 
 * Firefox
-* Internet Explorer 
+* Internet Explorer ~
 * Safari 
 * Opera 
 
@@ -15,7 +15,7 @@
 * Window
 
 **** Browser Testing Website Links *****
-1. browserstack.com
+1. Browserstack.com
 2. CrossBrowserTesting.com
 
 
