@@ -15,8 +15,8 @@
 * Window
 
 **** Browser Testing Website Links *****
-1.[CrossBrowserTesting](https://CrossBrowserTesting.com/)
-2.[Browserstack](https://Browserstack.com/)
+* [CrossBrowserTesting](https://CrossBrowserTesting.com/)
+* [Browserstack](https://Browserstack.com/)
 
 
  
